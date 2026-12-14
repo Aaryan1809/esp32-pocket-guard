@@ -1248,7 +1248,8 @@ String dataJson() {
 String makePassword() {
   const char *letters = "abcdefghjkmnpqrstuvwxyz23456789";  // no look-alikes
   String p = "guard-";
-  for (int i = 0; i < 6; i++) p += letters[esp_random() % strlen(letters)];
+  // Long, because someone who records a hotspot connection can try guesses offline.
+  for (int i = 0; i < 12; i++) p += letters[esp_random() % strlen(letters)];
   return p;
 }
 
