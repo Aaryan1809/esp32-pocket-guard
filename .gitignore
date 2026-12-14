@@ -1,0 +1,11 @@
+# Built programs and flash backups can contain saved passwords: never commit them.
+*.bin
+*.elf
+*.map
+build/
+*.parts/
+
+# Local secrets and captures
+wifi.txt
+secrets.h
+*.csv
