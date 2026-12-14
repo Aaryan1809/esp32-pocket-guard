@@ -7,11 +7,11 @@ It tells you who is on your Wi-Fi, notices when someone moves in the room, sets 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/home-dark.png">
-    <img src="docs/images/home.png" width="200" alt="Home screen: all quiet, a two-minute movement graph, who is home and today's counts">
+    <img src="docs/images/home.png" width="180" alt="Home screen: all quiet, a two-minute movement graph, who is home and today's counts">
   </picture>
-  <img src="docs/images/devices.png" width="200" alt="Devices screen: named devices and one that is not on the list">
-  <img src="docs/images/activity.png" width="200" alt="Activity screen: alerts in plain language with one explanation opened">
-  <img src="docs/images/learn.png" width="200" alt="Learn screen: four security missions">
+  <img src="docs/images/devices.png" width="180" alt="Devices screen: named devices and one that is not on the list">
+  <img src="docs/images/activity.png" width="180" alt="Activity screen: alerts in plain language with one explanation opened">
+  <img src="docs/images/learn.png" width="180" alt="Learn screen: four security missions">
 </p>
 
 <sub>The real dashboard, filled with made-up data.</sub>
